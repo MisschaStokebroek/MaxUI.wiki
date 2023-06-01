@@ -1,0 +1,1 @@
+Mask settings for MaxUI
